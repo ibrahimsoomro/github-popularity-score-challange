@@ -1,0 +1,72 @@
+**/node_modules
+**/__tests__
+
+npm-debug.log
+yarn-error.log
+
+**/.git
+**/.yarnrc
+.githooks
+.circleci
+
+dist
+build
+
+# CRITICAL: Environment files
+.env-cmdrc.js
+.env*
+*.env
+.env.dev
+.env.test
+.env.production
+.env.local
+
+# Node version files
+.node_version
+.nvmrc
+
+# IDE and editor files
+.idea
+.vscode/
+.cursor/
+
+# Logs
+logs/
+*.log
+
+# Build cache files (not needed for build)
+*.tsbuildinfo
+.eslintcache
+
+# Code quality tools (not needed for build)
+.prettierignore
+.prettierrc.js
+eslint.config.js
+jest.config.js
+nodemon.json
+.lintstagedrc.js
+
+# SWC config (not needed for TypeScript build)
+.swcrc
+
+# Documentation and scripts (not needed for build)
+docs/
+scripts/
+Makefile
+plopfile.mjs
+.releaserc.json
+
+# OpenAPI spec (if not needed at runtime)
+openapi.yaml
+
+# Git hooks
+.hooks/
+
+# Test files
+coverage/
+.nyc_output/
+*.lcov
+
+# Package manager caches
+.npm/
+.yarn/

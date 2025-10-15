@@ -1,0 +1,12 @@
+{
+  "watch": ["src"],
+  "ext": "ts,yaml,json",
+  "ignore": ["*.spec.ts"],
+  "exec": "node -r ts-node/register -r tsconfig-paths/register ./src/index.ts",
+  "env": {
+    "NODE_ENV": "dev",
+    "TS_NODE_PROJECT": "./tsconfig.json"
+  },
+  "delay": "2500",
+  "legacyWatch": true
+}
